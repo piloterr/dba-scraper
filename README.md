@@ -15,8 +15,8 @@ Use it for listing monitoring, price benchmarks, stock sourcing or market analyt
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [DBA Ad API](#dba-ad-api) | `/v2/dba/ad` | 1 | One DBA classified. query is the full ad URL from a search result. |
-| [DBA Search API](#dba-search-api) | `/v2/dba/search` | 2 | DBA classifieds search. query is a keyword such as cykel, or a results URL. page starts at 1. DBA Markedspladsen, the general classifieds marketplace. Vehicle sections under /mobility are not searched. |
+| [DBA Ad API](#dba-ad-api) | `/v2/dba/ad` | 100 | One DBA classified. query is the full ad URL from a search result. |
+| [DBA Search API](#dba-search-api) | `/v2/dba/search` | 200 | DBA classifieds search. query is a keyword such as cykel, or a results URL. page starts at 1. DBA Markedspladsen, the general classifieds marketplace. Vehicle sections under /mobility are not searched. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 One DBA classified. query is the full ad URL from a search result.
 
-`GET | POST https://api.piloterr.com/v2/dba/ad` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/dba/ad` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -156,7 +156,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 DBA classifieds search. query is a keyword such as cykel, or a results URL. page starts at 1. DBA Markedspladsen, the general classifieds marketplace. Vehicle sections under /mobility are not searched.
 
-`GET | POST https://api.piloterr.com/v2/dba/search` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/dba/search` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -326,7 +326,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/dba/ad` **1**, `/v2/dba/search` **2**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/dba/ad` **100**, `/v2/dba/search` **200**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the DBA API return?
 
