@@ -9,14 +9,14 @@
 The **Piloterr DBA Scraper API** lets you extract public data from DBA as **clean, structured JSON** — no proxies, headless browsers or HTML parsing to maintain. Endpoints available in production:
 
 - **DBA Ad API** — One DBA classified.
-- **DBA Search API** — DBA classifieds search.
+- **DBA Search API** — Search DBA Markedspladsen, the general classifieds marketplace on dba.dk, by keyword or results URL with paging.
 
 Use it for listing monitoring, price benchmarks, stock sourcing or market analytics on second-hand and vehicle marketplaces.
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
 | [DBA Ad API](#dba-ad-api) | `/v2/dba/ad` | 100 | One DBA classified. query is the full ad URL from a search result. |
-| [DBA Search API](#dba-search-api) | `/v2/dba/search` | 200 | DBA classifieds search. query is a keyword such as cykel, or a results URL. page starts at 1. DBA Markedspladsen, the general classifieds marketplace. Vehicle sections under /mobility are not searched. |
+| [DBA Search API](#dba-search-api) | `/v2/dba/search` | 200 | Search DBA Markedspladsen, the general classifieds marketplace on dba.dk, by keyword or results URL with paging. Vehicle sections are not searched. |
 
 ## Table of contents
 
@@ -154,7 +154,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 ## DBA Search API
 
-DBA classifieds search. query is a keyword such as cykel, or a results URL. page starts at 1. DBA Markedspladsen, the general classifieds marketplace. Vehicle sections under /mobility are not searched.
+Search DBA Markedspladsen, the general classifieds marketplace on dba.dk, by keyword or results URL with paging. Vehicle sections are not searched.
 
 `GET | POST https://api.piloterr.com/v2/dba/search` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
@@ -362,12 +362,12 @@ Use Piloterr from your own language with a typed client:
 
 ## Related scrapers
 
+- [Autoplius Scraper API](https://github.com/piloterr/autoplius-scraper)
 - [AutoScout24 Scraper API](https://github.com/piloterr/autoscout24-scraper)
+- [Autotalli Scraper API](https://github.com/piloterr/autotalli-scraper)
 - [Autotrader Scraper API](https://github.com/piloterr/autotrader-scraper)
-- [Bland Scraper API](https://github.com/piloterr/bland-scraper)
-- [Blocket Scraper API](https://github.com/piloterr/blocket-scraper)
-- [Copart Scraper API](https://github.com/piloterr/copart-scraper)
-- [Craigslist Scraper API](https://github.com/piloterr/craigslist-scraper)
+- [Autovit Scraper API](https://github.com/piloterr/autovit-scraper)
+- [Bazoš Scraper API](https://github.com/piloterr/bazos-scraper)
 - [All Piloterr scrapers on GitHub](https://github.com/piloterr)
 
 ## Support
